@@ -9,6 +9,7 @@ Welcome to the intro-to-node wiki!
 * [Post-class answer key](Post-class-answers)
 ## Good Links ##
 * [What you should know to understand the Node.js Event Loop](https://medium.com/the-node-js-collection/what-you-should-know-to-really-understand-the-node-js-event-loop-and-its-metrics-c4907b19da4c)
+* [Everything You Need to Know about Node.js Event Loop](https://youtu.be/PNa9OMajw9w)
 
 ## To-do Items ##
 
