@@ -7,6 +7,8 @@ Welcome to the intro-to-node wiki!
 ## Answer Keys ##
 * [Pre-class answer key](Pre-class-answers)
 * [Post-class answer key](Post-class-answers)
+## Good Links ##
+* [What you should know to understand the Node.js Event Loop](https://medium.com/the-node-js-collection/what-you-should-know-to-really-understand-the-node-js-event-loop-and-its-metrics-c4907b19da4c)
 
 ## To-do Items ##
 
